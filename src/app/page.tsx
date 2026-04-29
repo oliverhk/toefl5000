@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 
 export default function Home() {
@@ -10,19 +11,19 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <span className="text-2xl">📚</span>
-            <span className="font-bold text-xl text-gray-900">TOEFL5000</span>
+            <span className="font-bold text-xl text-gray-900">單字大師</span>
           </div>
           <div className="flex items-center gap-6">
-            <a href="#features" className="text-gray-600 hover:text-primary transition">Features</a>
-            <a href="#screenshots" className="text-gray-600 hover:text-primary transition">Screenshots</a>
-            <a href="#privacy" className="text-gray-600 hover:text-primary transition">Privacy</a>
+            <a href="#features" className="text-gray-600 hover:text-primary transition">功能</a>
+            <a href="#screenshots" className="text-gray-600 hover:text-primary transition">截圖</a>
+            <a href="#privacy" className="text-gray-600 hover:text-primary transition">隱私</a>
             <a 
               href="https://apps.apple.com" 
               target="_blank"
               rel="noopener noreferrer"
               className="bg-primary text-white px-5 py-2 rounded-full font-medium hover:bg-orange-600 transition"
             >
-              Download
+              下載
             </a>
           </div>
         </div>
@@ -37,10 +38,10 @@ export default function Home() {
                 📱 iOS App Only
               </div>
               <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                Master <span className="text-primary">5000</span> TOEFL Words
+                掌握 <span className="text-primary">5000</span> 個必學詞彙
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                The ultimate vocabulary builder for TOEFL preparation. Learn all essential 5000 words with smart flashcards, quizzes, and progress tracking.
+                終極詞彙記憶應用，用智能閃卡、測驗和進度追蹤學習所有重要詞彙。
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <a 
@@ -52,13 +53,13 @@ export default function Home() {
                   <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
                   </svg>
-                  Download on App Store
+                  App Store 下載
                 </a>
                 <a 
                   href="#features"
                   className="border-2 border-gray-200 text-gray-700 px-8 py-4 rounded-xl font-medium hover:border-primary hover:text-primary transition"
                 >
-                  Learn More
+                  了解更多
                 </a>
               </div>
             </div>
@@ -68,29 +69,29 @@ export default function Home() {
                   <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden">
                     <div className="bg-primary h-64 flex flex-col items-center justify-center text-white p-6">
                       <div className="text-7xl mb-4">📚</div>
-                      <h2 className="text-2xl font-bold mb-2">TOEFL5000</h2>
-                      <p className="text-white/80 text-sm text-center">Master 5000 Words</p>
+                      <h2 className="text-2xl font-bold mb-2">單字大師</h2>
+                      <p className="text-white/80 text-sm text-center">掌握 5000 詞彙</p>
                     </div>
                     <div className="p-4 space-y-3">
                       <div className="flex items-center gap-3 p-3 bg-orange-50 rounded-xl">
                         <span className="text-2xl">🎯</span>
                         <div>
-                          <p className="font-medium text-gray-900">Progress</p>
-                          <p className="text-sm text-gray-500">1,234 / 5,000 words</p>
+                          <p className="font-medium text-gray-900">進度</p>
+                          <p className="text-sm text-gray-500">1,234 / 5,000 詞</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-3 p-3 bg-green-50 rounded-xl">
                         <span className="text-2xl">✅</span>
                         <div>
-                          <p className="font-medium text-gray-900">Mastered</p>
-                          <p className="text-sm text-gray-500">432 words</p>
+                          <p className="font-medium text-gray-900">已掌握</p>
+                          <p className="text-sm text-gray-500">432 詞</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-3 p-3 bg-blue-50 rounded-xl">
                         <span className="text-2xl">📊</span>
                         <div>
-                          <p className="font-medium text-gray-900">Streak</p>
-                          <p className="text-sm text-gray-500">7 days</p>
+                          <p className="font-medium text-gray-900">連續天數</p>
+                          <p className="text-sm text-gray-500">7 天</p>
                         </div>
                       </div>
                     </div>
@@ -108,19 +109,19 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
               <p className="text-4xl font-bold text-primary mb-2">5000</p>
-              <p className="text-gray-400">Essential Words</p>
+              <p className="text-gray-400">必學詞彙</p>
             </div>
             <div>
               <p className="text-4xl font-bold text-white mb-2">100%</p>
-              <p className="text-gray-400">Offline Support</p>
+              <p className="text-gray-400">離線支援</p>
             </div>
             <div>
-              <p className="text-4xl font-bold text-white mb-2">Smart</p>
-              <p className="text-gray-400">Spaced Repetition</p>
+              <p className="text-4xl font-bold text-white mb-2">智能</p>
+              <p className="text-gray-400">間隔重複算法</p>
             </div>
             <div>
-              <p className="text-4xl font-bold text-white mb-2">Free</p>
-              <p className="text-gray-400">To Download</p>
+              <p className="text-4xl font-bold text-white mb-2">免費</p>
+              <p className="text-gray-400">下載使用</p>
             </div>
           </div>
         </div>
@@ -130,39 +131,39 @@ export default function Home() {
       <section id="features" className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Why TOEFL5000?</h2>
-            <p className="text-xl text-gray-600">Everything you need to ace the TOEFL vocabulary section</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">為什麼選擇單字大師？</h2>
+            <p className="text-xl text-gray-600">你需要的一切，幫助你掌握詞彙</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="p-8 bg-orange-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">🎯</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Smart Flashcards</h3>
-              <p className="text-gray-600">Adaptive flashcards that adjust to your learning pace and focus on words you need most.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">智能閃卡</h3>
+              <p className="text-gray-600">自適應閃卡，根據你的學習節奏調整，重點記憶你需要最多的詞彙。</p>
             </div>
             <div className="p-8 bg-blue-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">🧠</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Spaced Repetition</h3>
-              <p className="text-gray-600">Scientifically proven method to help you remember words for the long term.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">間隔重複</h3>
+              <p className="text-gray-600">科學驗證的方法，幫助你長期記住詞彙。</p>
             </div>
             <div className="p-8 bg-green-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">📊</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Progress Tracking</h3>
-              <p className="text-gray-600">Detailed statistics show your learning progress and keep you motivated.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">進度追蹤</h3>
+              <p className="text-gray-600">詳細統計顯示你的學習進度，讓你保持動力。</p>
             </div>
             <div className="p-8 bg-purple-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">✍️</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Practice Quizzes</h3>
-              <p className="text-gray-600">Test your knowledge with various quiz modes including fill-in-blank and matching.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">練習測驗</h3>
+              <p className="text-gray-600">多种測驗模式測試你的知識，包括填空和配對。</p>
             </div>
             <div className="p-8 bg-yellow-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">📱</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Offline Mode</h3>
-              <p className="text-gray-600">Learn anywhere, anytime. No internet connection required after download.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">離線模式</h3>
+              <p className="text-gray-600">隨時隨地學習。下載後無需互聯網連接。</p>
             </div>
             <div className="p-8 bg-pink-50 rounded-2xl hover:shadow-lg transition">
               <div className="text-5xl mb-4">🎮</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Gamification</h3>
-              <p className="text-gray-600">Earn achievements, maintain streaks, and compete with friends on the leaderboard.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">遊戲化</h3>
+              <p className="text-gray-600">獲得成就、保持連續記録並在排行榜上與朋友競爭。</p>
             </div>
           </div>
         </div>
@@ -172,37 +173,21 @@ export default function Home() {
       <section id="screenshots" className="py-20 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">App Screenshots</h2>
-            <p className="text-xl text-gray-600">See how TOEFL5000 helps you learn</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">應用截圖</h2>
+            <p className="text-xl text-gray-600">看看單字大師如何幫助你學習</p>
           </div>
           <div className="flex justify-center gap-6 overflow-x-auto pb-4">
-            {/* Screenshot Placeholder 1 */}
-            <div className="flex-shrink-0 w-48 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200">
-              <div className="w-full h-full bg-gradient-to-br from-primary to-orange-400 rounded-xl flex flex-col items-center justify-center text-white">
-                <div className="text-6xl mb-4">📖</div>
-                <p className="font-bold">Flashcard View</p>
-              </div>
+            <div className="flex-shrink-0 w-56 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200 overflow-hidden">
+              <Image src="/screenshots/screenshot1.png" alt="Flashcard View" width={224} height={384} className="w-full h-full object-cover rounded-xl" />
             </div>
-            {/* Screenshot Placeholder 2 */}
-            <div className="flex-shrink-0 w-48 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200">
-              <div className="w-full h-full bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex flex-col items-center justify-center text-white">
-                <div className="text-6xl mb-4">❓</div>
-                <p className="font-bold">Quiz Mode</p>
-              </div>
+            <div className="flex-shrink-0 w-56 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200 overflow-hidden">
+              <Image src="/screenshots/screenshot2.png" alt="Quiz Mode" width={224} height={384} className="w-full h-full object-cover rounded-xl" />
             </div>
-            {/* Screenshot Placeholder 3 */}
-            <div className="flex-shrink-0 w-48 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200">
-              <div className="w-full h-full bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex flex-col items-center justify-center text-white">
-                <div className="text-6xl mb-4">📈</div>
-                <p className="font-bold">Progress Stats</p>
-              </div>
+            <div className="flex-shrink-0 w-56 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200 overflow-hidden">
+              <Image src="/screenshots/screenshot3.png" alt="Progress Stats" width={224} height={384} className="w-full h-full object-cover rounded-xl" />
             </div>
-            {/* Screenshot Placeholder 4 */}
-            <div className="flex-shrink-0 w-48 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200">
-              <div className="w-full h-full bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex flex-col items-center justify-center text-white">
-                <div className="text-6xl mb-4">🏆</div>
-                <p className="font-bold">Achievements</p>
-              </div>
+            <div className="flex-shrink-0 w-56 h-96 bg-white rounded-2xl shadow-lg p-2 border border-gray-200 overflow-hidden">
+              <Image src="/screenshots/screenshot4.png" alt="Achievements" width={224} height={384} className="w-full h-full object-cover rounded-xl" />
             </div>
           </div>
         </div>
@@ -212,25 +197,25 @@ export default function Home() {
       <section id="privacy" className="py-20 px-6">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Privacy Policy</h2>
-            <p className="text-gray-600">Your privacy matters to us</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">隱私政策</h2>
+            <p className="text-gray-600">你的隱私對我們很重要</p>
           </div>
           <div className="prose prose-gray max-w-none">
             <div className="bg-gray-50 p-8 rounded-2xl space-y-6 text-gray-700">
-              <h3 className="text-xl font-bold text-gray-900">Data Collection</h3>
-              <p>TOEFL5000 stores all your learning data locally on your device. We do not collect, transmit, or store any personal information on our servers.</p>
+              <h3 className="text-xl font-bold text-gray-900">數據收集</h3>
+              <p>單字大師將所有學習數據存儲在你的設備上。我們不會在我們的服務器上收集、傳輸或存儲任何個人信息。</p>
               
-              <h3 className="text-xl font-bold text-gray-900">Third-Party Services</h3>
-              <p>We may use third-party analytics services to improve the app. These services only collect anonymous usage data that cannot be used to identify you.</p>
+              <h3 className="text-xl font-bold text-gray-900">第三方服務</h3>
+              <p>我們可能使用第三方分析服務來改進應用。這些服務只收集無法用於識別你的匿名使用數據。</p>
               
-              <h3 className="text-xl font-bold text-gray-900">Children's Privacy</h3>
-              <p>This app is not intended for children under 13 years of age. We do not knowingly collect personal information from children.</p>
+              <h3 className="text-xl font-bold text-gray-900">兒童隱私</h3>
+              <p>本應用不適合13歲以下的兒童使用。我們不會故意收集來自兒童的個人信息。</p>
               
-              <h3 className="text-xl font-bold text-gray-900">Updates</h3>
-              <p>We may update this privacy policy from time to time. Any changes will be posted on this page.</p>
+              <h3 className="text-xl font-bold text-gray-900">更新</h3>
+              <p>我們可能會不時更新此隱私政策。任何更改都會發布在此頁面上。</p>
               
-              <h3 className="text-xl font-bold text-gray-900">Contact</h3>
-              <p>If you have any questions about this privacy policy, please contact us at:<br/>
+              <h3 className="text-xl font-bold text-gray-900">聯繫我們</h3>
+              <p>如果你對此隱私政策有任何疑問，請聯繫我們：<br/>
               <a href="mailto:dev@gokujoumonoya.com" className="text-primary hover:underline">dev@gokujoumonoya.com</a></p>
             </div>
           </div>
@@ -240,8 +225,8 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-20 px-6 bg-gradient-to-r from-primary to-orange-500">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-white mb-4">Ready to Master TOEFL Vocabulary?</h2>
-          <p className="text-xl text-white/90 mb-8">Download now and start your journey to TOEFL success</p>
+          <h2 className="text-4xl font-bold text-white mb-4">準備好掌握詞彙了嗎？</h2>
+          <p className="text-xl text-white/90 mb-8">立即下載，開始你的詞彙大師之旅</p>
           <a 
             href="https://apps.apple.com" 
             target="_blank"
@@ -251,7 +236,7 @@ export default function Home() {
             <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
             </svg>
-            Download on App Store
+            App Store 下載
           </a>
         </div>
       </section>
@@ -262,15 +247,15 @@ export default function Home() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
               <span className="text-2xl">📚</span>
-              <span className="font-bold text-xl text-white">TOEFL5000</span>
+              <span className="font-bold text-xl text-white">單字大師</span>
             </div>
             <div className="flex items-center gap-6 text-gray-400">
-              <a href="#features" className="hover:text-white transition">Features</a>
-              <a href="#screenshots" className="hover:text-white transition">Screenshots</a>
-              <a href="#privacy" className="hover:text-white transition">Privacy</a>
+              <a href="#features" className="hover:text-white transition">功能</a>
+              <a href="#screenshots" className="hover:text-white transition">截圖</a>
+              <a href="#privacy" className="hover:text-white transition">隱私</a>
             </div>
             <div className="text-gray-400 text-sm">
-              © 2024 TOEFL5000. All rights reserved.
+              © 2024 單字大師. All rights reserved.
             </div>
           </div>
           <div className="mt-8 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
